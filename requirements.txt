@@ -1,0 +1,15 @@
+ollama
+Pillow
+pyautogui
+pyperclip
+ddgs
+edge-tts
+SpeechRecognition
+pygame
+numpy
+chromadb
+sentence-transformers
+google-api-python-client
+google-auth-oauthlib
+google-auth-httplib2
+PyInstaller

@@ -1,0 +1,29 @@
+name: CI
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  smoke-test:
+    runs-on: windows-latest
+
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install dependencies
+        run: |
+          python -m pip install --upgrade pip
+          pip install -r requirements.txt
+
+      - name: Syntax and import check
+        run: |
+          python -B -c "import pathlib; files=['friday.py','friday_paths.py','build_exe.py','friday_agent/__init__.py','friday_agent/__main__.py','friday_agent/app.py','friday_agent/connectors.py','friday_agent/ui.py']; [compile(pathlib.Path(f).read_text(encoding='utf-8'), f, 'exec') for f in files]; print('syntax ok')"
+          python -c "import friday, friday_agent.app, friday_agent.connectors, friday_agent.ui; print('imports ok')"
+

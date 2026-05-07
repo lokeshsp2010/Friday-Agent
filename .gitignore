@@ -1,0 +1,42 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyd
+*.so
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Build artifacts
+build/
+dist/
+*.spec.bak
+*.log
+
+# App runtime data
+memory/episodic/
+memory/vector/
+memory/voiceprint.pkl
+memory/tmp*.mp3
+memory/tmp*.wav
+tools/credentials.json
+tools/token.json
+whatsapp_coords.txt
+*.mp3
+*.wav
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+brain/model/
+brain/*.zip
+data/processed/
+
