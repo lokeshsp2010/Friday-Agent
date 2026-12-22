@@ -2,6 +2,10 @@
 
 Friday Agent is a desktop AI assistant built for Windows. It combines voice wake word handling, local memory, Google connector support, and a fallback LLM chat flow through Ollama.
 
+**Official project page:** https://lokeshsaravanan.work/projects/friday-agent.html  
+**Portfolio:** https://lokeshsaravanan.work/
+
+
 ## What it does
 
 - Voice wake word: say `Hey Friday`
